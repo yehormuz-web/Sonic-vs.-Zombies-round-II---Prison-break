@@ -1367,7 +1367,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   failure_director: {fileID: 903009578}
   success_director: {fileID: 0}
-  timetoclick: 4
+  timetoclick: 6
   timer: -1
   Original_TimeLine: {fileID: 460317903}
 --- !u!114 &460317908

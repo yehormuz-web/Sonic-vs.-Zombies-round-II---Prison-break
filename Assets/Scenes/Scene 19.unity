@@ -304,7 +304,7 @@ RectTransform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 81176488}
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: 0, z: -1089}
   m_LocalScale: {x: 5.219221, y: 2.441627, z: 2.441627}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1657,7 +1657,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_Sprite: {fileID: -3679490706699818638, guid: 7e557d01cf4b65644b7f5751e1bfff5b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
@@ -1678,7 +1678,7 @@ Transform:
   m_GameObject: {fileID: 1747275886}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -960.2, y: -608.5, z: 0}
+  m_LocalPosition: {x: -960.2, y: -539.82, z: 0}
   m_LocalScale: {x: 2.401747, y: 2.2341833, z: 2.2341833}
   m_ConstrainProportionsScale: 0
   m_Children: []

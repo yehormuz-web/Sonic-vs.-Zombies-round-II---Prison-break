@@ -1,5 +1,22 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-9133072972331560876
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4f10dd60657c6004587f237a7e90f8e4, type: 3}
+  m_Name: AudioPlayableAsset
+  m_EditorClassIdentifier: 
+  m_Clip: {fileID: 8300000, guid: 0cc33f18d4c598247817d94f86d57790, type: 3}
+  m_Loop: 0
+  m_bufferingTime: 0.1
+  m_ClipProperties:
+    volume: 1
 --- !u!114 &-9062685962642212014
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -37,7 +54,7 @@ MonoBehaviour:
     m_Start: 0
     m_ClipIn: 0
     m_Asset: {fileID: -7809605184117511058}
-    m_Duration: 6.556734693877551
+    m_Duration: 6.191020408163265
     m_TimeScale: 1
     m_ParentTrack: {fileID: -8179848151120934240}
     m_EaseInDuration: 0
@@ -129,22 +146,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fde0d25a170598d46a0b9dc16b4527a5, type: 3}
   m_Name: ActivationPlayableAsset
   m_EditorClassIdentifier: 
---- !u!114 &-4831803409881813538
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 15c38f6fa1940124db1ab7f6fe7268d1, type: 3}
-  m_Name: Signal Emitter
-  m_EditorClassIdentifier: 
-  m_Time: 6.466666666666667
-  m_Retroactive: 0
-  m_EmitOnce: 0
-  m_Asset: {fileID: 11400000, guid: a5a0f4d31d78d26458fe8101b2960995, type: 2}
 --- !u!114 &11400000
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -194,8 +195,8 @@ MonoBehaviour:
   - m_Version: 1
     m_Start: 0
     m_ClipIn: 0
-    m_Asset: {fileID: 3388720570317894389}
-    m_Duration: 6.556734693877551
+    m_Asset: {fileID: -9133072972331560876}
+    m_Duration: 6.191020408163265
     m_TimeScale: 1
     m_ParentTrack: {fileID: 3106022230162193390}
     m_EaseInDuration: 0
@@ -259,7 +260,7 @@ MonoBehaviour:
     m_PreExtrapolationMode: 0
     m_PostExtrapolationTime: 0
     m_PreExtrapolationTime: 0
-    m_DisplayName: Sonic-(Sonic-Frontiers)-2026-11-10-11-19-So,-one-of-us-has-to-go-to-the-control-panel-to
+    m_DisplayName: Sonic-(Sonic-Frontiers)-2026-11-28-10-02-So,-one-of-us-has-to-go-to-the-control-panel-to
   m_Markers:
     m_Objects: []
   m_TrackProperties:
@@ -289,25 +290,7 @@ MonoBehaviour:
   m_Clips: []
   m_Markers:
     m_Objects:
-    - {fileID: -4831803409881813538}
     - {fileID: 9009949111475472058}
---- !u!114 &3388720570317894389
-MonoBehaviour:
-  m_ObjectHideFlags: 1
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4f10dd60657c6004587f237a7e90f8e4, type: 3}
-  m_Name: AudioPlayableAsset
-  m_EditorClassIdentifier: 
-  m_Clip: {fileID: 8300000, guid: a12e278223b1d564b9030ae99b7080be, type: 3}
-  m_Loop: 0
-  m_bufferingTime: 0.1
-  m_ClipProperties:
-    volume: 1
 --- !u!114 &3913653718114952352
 MonoBehaviour:
   m_ObjectHideFlags: 1
@@ -330,7 +313,7 @@ MonoBehaviour:
   m_Children: []
   m_Clips:
   - m_Version: 1
-    m_Start: 7.3
+    m_Start: 6.475099102128297
     m_ClipIn: 0
     m_Asset: {fileID: -4889520485436763253}
     m_Duration: 5
@@ -426,7 +409,7 @@ MonoBehaviour:
     m_Start: 0
     m_ClipIn: 0
     m_Asset: {fileID: -9062685962642212014}
-    m_Duration: 6.556734693877551
+    m_Duration: 6.191020408163265
     m_TimeScale: 1
     m_ParentTrack: {fileID: 5302304829974131729}
     m_EaseInDuration: 0
@@ -506,7 +489,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 15c38f6fa1940124db1ab7f6fe7268d1, type: 3}
   m_Name: Signal Emitter
   m_EditorClassIdentifier: 
-  m_Time: 7.366666666666666
+  m_Time: 6.5417657687949635
   m_Retroactive: 0
   m_EmitOnce: 0
   m_Asset: {fileID: 11400000, guid: a5a0f4d31d78d26458fe8101b2960995, type: 2}
